@@ -49,7 +49,7 @@
 
 ---
 
-`new UIMenuItem(caption, description = '')`
+`new UIMenuItem(caption, description = '', data = null)`
 * **Functions**
 * `SetLeftBadge(BadgeStyle)`
 * `SetRightBadge(BadgeStyle)`
