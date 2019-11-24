@@ -85,6 +85,7 @@
 
 `new UIMenuDynamicListItem(caption, description = '', lowerThreshold = 0, upperThreshold = 10, startValue = 0, data = null)` (Extends `UIMenuItem`)
 **Does not support `SetRightBadge` and `SetRightLabel`**
+
 **Inherits `UIMenuItem`**
 * **Properties**
 * `PreCaptionText: string`
@@ -99,6 +100,7 @@
 ---
 
 `new UIMenuCheckboxItem(caption, checked = false, description = '', data = null)` (Extends `UIMenuItem`)
+
 **Does not support `SetRightBadge` and `SetRightLabel`**
 **Inherits `UIMenuItem`**
 * **Properties**
@@ -110,6 +112,7 @@
 
 `new UIMenuSliderItem(caption, Items, Startindex, description = '', divider = false, data = null)` (Extends `UIMenuItem`)
 **Does not support `SetRightBadge` and `SetRightLabel`**
+
 **Inherits `UIMenuItem`**
 * **Properties**
 * `Index: number`
