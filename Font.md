@@ -11,7 +11,7 @@ enum Font {
 
 ### Usage
 ```js
-const { Font } = require('nativeui');
+const { Font, Menu } = require('nativeui');
 
 const ui = new Menu('Test UI', 'Test UI Subtitle', new Point(50, 50));
 ui.Description.font = Font.HouseScript;
