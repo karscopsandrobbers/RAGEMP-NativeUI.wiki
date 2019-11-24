@@ -83,7 +83,9 @@
 ---
 
 `new UIMenuDynamicListItem(caption, description = '', lowerThreshold = 0, upperThreshold = 10, startValue = 0, data = null)` (Extends `UIMenuItem`)
+
 **Does not support `SetRightBadge` and `SetRightLabel`**
+
 **Inherits `UIMenuItem`**
 * **Properties**
 * `PreCaptionText: string`
