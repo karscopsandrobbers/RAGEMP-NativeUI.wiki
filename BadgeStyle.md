@@ -37,7 +37,7 @@ enum BadgeStyle {
 
 ### Usage
 ```js
-const { BadgeStyle, Point, Menu, UIMenuItem } = require('kcnr/gui/nativeui/index.js');
+const { BadgeStyle, Point, Menu, UIMenuItem } = require('nativeui');
 
 const
     muted = true,
