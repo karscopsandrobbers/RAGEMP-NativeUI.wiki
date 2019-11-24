@@ -79,7 +79,7 @@
 * `Collection: ItemsCollection`
 * `SelectedItem: string`
 * `SelectedValue: string`
-* **Events
+* **Events**
 * ~~`ListChange: (Checked)`~~
 
 ---
@@ -96,7 +96,7 @@
 * `LowerThreshold: number`
 * `UpperThreshold: number`
 * `SelectedValue: number`
-* **Events
+* **Events**
 * `DynamicListChange: (Checked)`~~
 
 ---
