@@ -80,7 +80,7 @@
 * `SelectedItem: string`
 * `SelectedValue: string`
 * **Events**
-* ~~`ListChange: (Checked)`~~
+* `ListChange: (Checked)`~~
 
 ---
 
@@ -96,7 +96,7 @@
 * `LowerThreshold: number`
 * `UpperThreshold: number`
 * `SelectedValue: number`
-* **Events**
+* **Menu Event**
 * `DynamicListChange: (Checked)`~~
 
 ---
@@ -108,8 +108,8 @@
 **Inherits `UIMenuItem`**
 * **Properties**
 * `Checked: boolean`
-* **Events**
-* ~~`CheckedChanged: (Checked)`~~
+* **Menu Event**
+* `CheckboxChange: (Checked)`~~
 
 ---
 
