@@ -97,7 +97,7 @@
 * `UpperThreshold: number`
 * `SelectedValue: number`
 * **Events
-* ~~`DynamicListChange: (Checked)`~~
+* `DynamicListChange: (Checked)`~~
 
 ---
 
