@@ -12,13 +12,6 @@
 
 ---
 
-`new Size(Width, Height)`
-* **Properties**
-* `Width: number`
-* `Height: number`
-
----
-
 `new Color(Red, Green, Blue, Alpha = 255)`
 * **Properties**
 * `R: number`
