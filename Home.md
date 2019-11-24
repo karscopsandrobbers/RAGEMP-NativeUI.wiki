@@ -71,6 +71,7 @@
 ---
 
 `new UIMenuListItem(caption, description = '', collection = new ItemsCollection([]), startIndex = 0, data = null)` (Extends `UIMenuItem`)
+
 **Does not support `SetRightBadge` and `SetRightLabel`**
 **Inherits `UIMenuItem`**
 * **Properties**
